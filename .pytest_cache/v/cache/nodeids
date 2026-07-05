@@ -1,0 +1,6 @@
+[
+  "tests/test_main.py::test_crud",
+  "tests/test_main.py::test_forecast_needs_data",
+  "tests/test_main.py::test_health",
+  "tests/test_main.py::test_upload_csv"
+]
